@@ -1,0 +1,17 @@
+build/
+*.apk
+*.aab
+*.zip
+*.keystore
+*.jks
+signing.properties
+local.properties
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+.DS_Store
