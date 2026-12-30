@@ -58,7 +58,7 @@ KEY_PASSWORD='...' \
 
 ## 开发者
 
-generic
+Swag-rizz-3301
 
 ## 许可证
 
